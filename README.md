@@ -142,10 +142,6 @@ uv run pytest
 - How Elo ratings work and why they are order-dependent
 - Managing state across Streamlit reruns, and migrating a live SQLite schema safely
 
-## 🙏 Inspiration
-
-Inspired by [Open WebUI](https://github.com/open-webui/open-webui) and [LMArena](https://lmarena.ai). This is my own from-scratch implementation for learning.
-
 ## 📄 License
 
 [MIT](LICENSE) © 2026 Srikar Lakkimsetti
