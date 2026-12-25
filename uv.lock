@@ -1233,10 +1233,11 @@ wheels = [
 
 [[package]]
 name = "self-hosted-chat"
-version = "0.1.0"
+version = "0.2.0"
 source = { virtual = "." }
 dependencies = [
     { name = "httpx" },
+    { name = "pandas" },
     { name = "streamlit" },
 ]
 
@@ -1248,7 +1249,8 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx", specifier = ">=0.27" },
-    { name = "streamlit", specifier = ">=1.40" },
+    { name = "pandas", specifier = ">=2.0" },
+    { name = "streamlit", specifier = ">=1.45" },
 ]
 
 [package.metadata.requires-dev]

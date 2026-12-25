@@ -1,10 +1,11 @@
 [project]
 name = "self-hosted-chat"
-version = "0.1.0"
-description = "A self-hosted ChatGPT-style chat UI over local Ollama models"
+version = "0.2.0"
+description = "Chat with, compare and rank local LLMs: a self-hosted ChatGPT with a model arena and vision"
 requires-python = ">=3.11"
 dependencies = [
-    "streamlit>=1.40",
+    "streamlit>=1.45",
+    "pandas>=2.0",
     "httpx>=0.27",
 ]
 
